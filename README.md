@@ -1,70 +1,122 @@
-# Getting Started with Create React App
+# Task Management Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive task management application built with React.js and Redux Toolkit.
 
-## Available Scripts
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Add new tasks with a title
+- Edit existing task titles
+- Delete tasks
+- Mark tasks as Complete or Pending
+- Filter tasks by status (All, Pending, Completed)
+- Search tasks by title
+- Toggle between Light and Dark themes
+- Fully responsive design for mobile, tablet, and desktop
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Frontend**: React.js (Functional Components with Hooks)
+- **State Management**: Redux Toolkit
+- **Styling**: CSS3
+- **API**: Mock API for simulated backend operations
 
-### `npm test`
+## Installation & Setup
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Clone the repository:
+```bash
+git clone https://github.com/YOUR-USERNAME/task-management-dashboard.git
+cd task-management-dashboard
+```
 
-### `npm run build`
+2. Install dependencies:
+```bash
+npm install
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+3. Start the development server:
+```bash
+npm start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The application will open at `http://localhost:3000`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Usage
 
-### `npm run eject`
+### Managing Tasks
+- **Add a Task**: Enter a title in the input field and click "Add Task" or press Enter
+- **Edit a Task**: Click the pencil icon, modify the title, and press Enter or click outside to save
+- **Delete a Task**: Click the trash icon to remove the task
+- **Toggle Status**: Click the checkbox to mark a task as Complete or Pending
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Filtering & Searching
+- **Filter Tasks**: Use the All, Pending, or Completed buttons to filter your view
+- **Search Tasks**: Type in the search box to find tasks by title (works with active filters)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Theme
+- Click the sun/moon icon in the header to switch between Light and Dark themes
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```
+task-management-dashboard/
+├── public/
+│   └── index.html
+├── src/
+│   ├── App.js          # Main application with all components and Redux setup
+│   ├── App.css         # All styles and responsive design
+│   └── index.js        # Entry point
+├── package.json
+└── README.md
+```
 
-## Learn More
+## Key Implementation Details
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### State Management
+- Redux Toolkit with `createSlice` for task management
+- Centralized store with actions for add, update, delete, filter, and search operations
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Mock API
+- Simulates backend with async operations
+- Realistic response delays (200-300ms)
+- CRUD operations: fetch, add, update, delete
 
-### Code Splitting
+### Responsive Design
+- Mobile-first approach
+- Breakpoints: 480px (mobile), 640px (tablet)
+- Touch-friendly UI elements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Build for Production
 
-### Analyzing the Bundle Size
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+This creates an optimized production build in the `build/` folder.
 
-### Making a Progressive Web App
+## Browser Support
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile browsers
 
-### Advanced Configuration
+## Assignment Requirements Met
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+✅ Task Management (Display, Add, Edit, Delete)  
+✅ Task Status Management (Pending/Completed toggle)  
+✅ Filter Tasks (All, Pending, Completed)  
+✅ Search Tasks by title  
+✅ Mock API with async operations  
+✅ Light/Dark Theme toggle  
+✅ React.js with Hooks  
+✅ Redux Toolkit for state management  
+✅ Clean, readable code structure  
+✅ Mobile responsive design  
+✅ No errors, works correctly  
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## License
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project was created as part of a technical assignment.
